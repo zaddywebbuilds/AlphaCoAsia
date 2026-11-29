@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "rbc2-pcr-mcr-car-explained-singapore-insurer-capital-requirements",
+    title: "RBC2 Capital Requirements Singapore: PCR, MCR and CAR Explained for Insurers",
+    category: "Actuarial",
+    excerpt: "A plain-language explanation of the prescribed capital requirement, minimum capital requirement and capital adequacy ratio under RBC2, including the 99.5% one-year VaR calibration and the Tier 1, AT1 and Tier 2 structure. Includes a worked illustration and the errors finance and actuarial teams make most often.",
+    date: "2026-11-29",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["RBC2 capital requirements Singapore", "prescribed capital requirement Singapore", "minimum capital requirement insurer MAS", "RBC2 99.5% VaR"],
+  },
+  {
     slug: "overseas-insurance-broker-approval-singapore-mas-designated-country",
     title: "Overseas Insurance Broker Approval in Singapore: MAS Requirements for Designated Countries",
     category: "Regulatory",
