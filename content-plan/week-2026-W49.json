@@ -1,0 +1,77 @@
+{
+  "week": "2026-W49",
+  "planned_on": "2026-11-30",
+  "search_summary": "Search results show strong, fresh demand around 2026 MAS developments (PCC and collateralised reinsurance/ILS consultations, the Financial Services and Markets (Amendment) Act 2026 on proliferation financing, FSG-03 advertising rules) and new June 2026 MAS compliance toolkits for brokers, captives, marine mutuals and Lloyd's Asia Scheme. Competitor pages are mostly law-firm and big-consultancy marketing pages, with thin dedicated content on non-financial risk in ORSA, approved MAT insurers, actuarial modelling platforms for RBC2, and the IAIS July 2026 ORSA thematic note.",
+  "articles": [
+    {
+      "date": "2026-11-30",
+      "title": "MAS Compliance Toolkit for Insurance Brokers 2026: Approval, Notification and Submission Checklist",
+      "slug": "mas-compliance-toolkit-insurance-brokers-2026-checklist",
+      "primary_keyword": "MAS compliance toolkit insurance brokers",
+      "secondary_keywords": ["insurance broker compliance Singapore 2026", "Insurance Act notification requirements brokers", "MAS broker regulatory submissions"],
+      "category": "Regulatory",
+      "angle": "Turn MAS's 5 June 2026 broker compliance toolkit into a practical calendar and checklist of approvals, notifications and filings.",
+      "search_evidence": "Search 8 (Singapore insurance compliance 2026) surfaced the MAS Compliance Toolkit for Insurance Brokers issued June 2026; no dedicated explainer pages found from competitors."
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Approved MAT Insurer in Singapore: How to Apply for MAS Approval",
+      "slug": "approved-mat-insurer-singapore-apply-mas-approval",
+      "primary_keyword": "approved MAT insurer Singapore",
+      "secondary_keywords": ["marine aviation transit insurer MAS approval", "MAT insurance licence Singapore", "MAS approved MAT insurer requirements"],
+      "category": "Regulatory",
+      "angle": "Explain who needs MAT insurer approval, how it differs from a direct insurer licence, and what MAS expects in the application.",
+      "search_evidence": "Search 4 (MAS licence application insurance) returned dedicated MAS and GoBusiness pages for Approved MAT Insurer approval, with no advisory-firm explainer in the results."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Non-Financial Risks in ORSA: What MAS Expects Singapore Insurers to Cover",
+      "slug": "orsa-non-financial-risk-operational-climate-singapore-insurers",
+      "primary_keyword": "ORSA non-financial risk Singapore",
+      "secondary_keywords": ["ORSA report quality MAS", "operational risk ORSA insurers", "MAS ORSA review findings"],
+      "category": "Risk",
+      "angle": "Show how to integrate operational, cyber, conduct and climate risks into ORSA scenarios, responding to MAS's observation of limited non-financial risk coverage.",
+      "search_evidence": "Search 3 (ORSA requirements Singapore insurer) returned Insurance Business coverage that MAS flagged limited consideration of non-financial risks and asked insurers to refine ORSA reports."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "RAFM vs Prophet: Choosing an Actuarial Modelling Platform for Singapore RBC2 and IFRS 17",
+      "slug": "rafm-vs-prophet-actuarial-modelling-platform-rbc2-ifrs17-singapore",
+      "primary_keyword": "actuarial modelling platform Singapore insurers",
+      "secondary_keywords": ["RAFM vs Prophet", "RBC2 actuarial modelling", "IFRS 17 modelling software insurers"],
+      "category": "Actuarial",
+      "angle": "Practical decision framework for small and mid-sized Singapore insurers choosing, outsourcing or migrating actuarial modelling platforms.",
+      "search_evidence": "Search 7 (actuarial consulting Singapore insurance) showed WTW and other firms hiring for RBC2, IFRS 17 and RAFM/Prophet skills, signalling demand but no neutral comparison content."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "IAIS 2026 Thematic Note on ORSA-Based Solvency Regimes: Lessons for Asian Insurers",
+      "slug": "iais-2026-orsa-thematic-note-risk-based-solvency-asia-lessons",
+      "primary_keyword": "IAIS ORSA thematic note risk-based solvency",
+      "secondary_keywords": ["ORSA risk-based solvency regime Asia", "IAIS ORSA 2026", "ORSA APAC regulators comparison"],
+      "category": "APAC Markets",
+      "angle": "Summarise the July 2026 IAIS thematic note and what it means for insurers operating across Singapore, Hong Kong, and emerging ASEAN solvency regimes.",
+      "search_evidence": "Search 3 returned the IAIS July 2026 thematic note on building a risk-based solvency regime using ORSA as a basis, plus Trinidad's August 2026 ORSA guideline, showing regional regulatory momentum."
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Single Family Offices and Insurance Policies as Designated Investments: What MAS's Review Means for Insurers and Advisers",
+      "slug": "single-family-office-insurance-policies-designated-investments-mas-review",
+      "primary_keyword": "single family office insurance policies designated investments Singapore",
+      "secondary_keywords": ["MAS 13O 13U family office insurance", "family office insurance Singapore", "designated investments list MAS"],
+      "category": "APAC Markets",
+      "angle": "Explain the opportunity and compliance implications for insurers, brokers and financial advisers if MAS adds insurance policies to the single family office designated investments list.",
+      "search_evidence": "Search 1 (MAS insurance Singapore 2026) surfaced news that MAS may include insurance policies and digital payment tokens as designated investment assets for single family offices."
+    },
+    {
+      "date": "2026-12-06",
+      "title": "MAS Compliance Toolkits for Marine Mutual Insurers and Lloyd's Asia Scheme (June 2026)",
+      "slug": "mas-compliance-toolkit-marine-mutual-lloyds-asia-scheme-2026",
+      "primary_keyword": "Lloyd's Asia Scheme compliance toolkit",
+      "secondary_keywords": ["marine mutual insurer Singapore MAS", "MAS compliance toolkit captive insurers 2026", "Lloyd's Asia Scheme Singapore requirements"],
+      "category": "Regulatory",
+      "angle": "Walk through what the June 2026 MAS toolkits require of marine mutuals and Lloyd's Asia Scheme participants and how they differ from the direct insurer toolkit.",
+      "search_evidence": "Search 4 returned MAS compliance toolkits dated 22 June 2026 for marine mutual insurers, captive insurers and Lloyd's Asia Scheme; existing site content covers only direct insurers, reinsurers and captives generally."
+    }
+  ]
+}
