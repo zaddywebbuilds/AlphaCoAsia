@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "approved-mat-insurer-singapore-apply-mas-approval",
+    title: "Approved MAT Insurer in Singapore: How to Apply for MAS Approval",
+    category: "Regulatory",
+    excerpt: "Explains who needs approved MAT insurer status in Singapore, how it differs from a full direct insurer licence, and what MAS expects in the application. Covers the business plan, reinsurance programme, fit and proper assessment, timeline and common mistakes.",
+    date: "2026-12-01",
+    readTime: "7 min read",
+    author: "Alpha Consultant",
+    covers: ["approved MAT insurer Singapore", "marine aviation transit insurer MAS approval", "MAT insurance licence Singapore", "MAS approved MAT insurer requirements"],
+  },
+  {
     slug: "rbc2-pcr-mcr-car-explained-singapore-insurer-capital-requirements",
     title: "RBC2 Capital Requirements Singapore: PCR, MCR and CAR Explained for Insurers",
     category: "Actuarial",
