@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "orsa-non-financial-risk-operational-climate-singapore-insurers",
+    title: "Non-Financial Risks in ORSA: What MAS Expects Singapore Insurers to Cover",
+    category: "Risk",
+    excerpt: "MAS has observed limited coverage of non-financial risks in insurer ORSA reports. This article shows how to integrate operational, cyber, conduct, outsourcing and climate risks into the risk profile, scenarios and capital assessment, with a checklist to test your report before the next cycle.",
+    date: "2026-12-02",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["ORSA non-financial risk Singapore", "ORSA report quality MAS", "operational risk ORSA insurers", "MAS ORSA review findings"],
+  },
+  {
     slug: "approved-mat-insurer-singapore-apply-mas-approval",
     title: "Approved MAT Insurer in Singapore: How to Apply for MAS Approval",
     category: "Regulatory",
