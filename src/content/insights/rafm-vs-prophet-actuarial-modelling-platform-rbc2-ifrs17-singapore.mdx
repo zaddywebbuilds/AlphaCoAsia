@@ -1,0 +1,93 @@
+---
+title: "RAFM vs Prophet: Choosing an Actuarial Modelling Platform for Singapore RBC2 and IFRS 17"
+description: "How Singapore insurers should choose an actuarial modelling platform: RAFM vs Prophet, build, outsource or migrate, for RBC2 and IFRS 17 reporting."
+date: "2026-12-03"
+category: "Actuarial"
+author: "Alpha Consultant"
+tags: ["actuarial modelling platform Singapore insurers", "RAFM vs Prophet", "RBC2 actuarial modelling", "IFRS 17 modelling software insurers", "actuarial model governance"]
+readTime: "8 min read"
+---
+
+The right actuarial modelling platform for a Singapore insurer is the one that can produce RBC2 capital results and SFRS(I) 17 (IFRS 17) measurements from a single controlled set of cash flow projections, at a cost and staffing level the insurer can sustain. RAFM and Prophet are the two platforms most often compared by actuarial teams in Singapore, but the choice of actuarial modelling platform for Singapore insurers should rest on product mix, data architecture, model governance and the availability of skilled people, not on brand preference alone.
+
+This article sets out a practical decision framework for small and mid-sized insurers choosing, outsourcing or migrating a platform, and the checks that should be completed before any commitment is made.
+
+## What the platform has to do in Singapore
+
+Two reporting regimes place heavy demands on projection engines. The first is the risk-based capital framework administered by MAS under the Insurance Act 1966 and the Insurance (Valuation and Capital) Regulations 2004, where the valuation of policy liabilities, the required capital and the available capital all depend on cash flow projections. The second is SFRS(I) 17, the Singapore adoption of IFRS 17, which requires fulfilment cash flows, a risk adjustment for non-financial risk and a contractual service margin, calculated by group of contracts.
+
+A platform therefore needs to support at least the following:
+
+- Projection of best estimate cash flows by product, with the ability to run prescribed and company-specific assumptions.
+- Stochastic or scenario runs where options and guarantees exist, particularly for participating and investment-linked business.
+- Roll-forward and movement analysis for the contractual service margin, including experience variances and assumption changes.
+- Auditable links from policy data to results, so that the appointed actuary, external auditors and MAS can trace a figure back to its inputs.
+
+If a platform cannot do these without extensive spreadsheet bolt-ons, the insurer is carrying hidden operational risk, and that risk belongs in the ORSA and in the technology and model risk register.
+
+## RAFM and Prophet: how the two compare in practice
+
+Both platforms are established, widely used by life insurers and reinsurers, and capable of supporting RBC2 and IFRS 17 workflows. The differences that matter to a Singapore insurer are usually practical rather than technical.
+
+Prophet, from Wolters Kluwer, has a large installed base across Asia, a broad pool of experienced modellers and a substantial library of vendor-supported product templates and IFRS 17 functionality. RAFM, from RAFM Software, is used by a substantial number of reinsurers and life insurers, is often praised for transparent model structure and a flexible approach to building bespoke products, and has IFRS 17 and capital modules of its own.
+
+When comparing the two, ask for evidence on the following points rather than relying on sales material:
+
+- Product coverage: does the vendor library already cover your products, riders and reinsurance treaties, or will most models be built from scratch?
+- Run time and infrastructure: how long does a full valuation take on your volumes, and does the vendor support cloud or grid execution under your outsourcing and data residency policies?
+- IFRS 17 integration: is the contractual service margin engine native, or does it sit in a separate tool fed by exported cash flows?
+- Talent: how many modellers in Singapore know the platform, what do they cost, and how long does onboarding take?
+- Validation: what documentation, test cases and change logs does the vendor provide to support model validation?
+
+The fifth point is often underweighted. MAS expects insurers to control model risk as part of enterprise risk management, and an unvalidated platform migration is one of the fastest ways to create a reportable weakness.
+
+## Build, buy, outsource or hybrid
+
+Many small and mid-sized Singapore insurers do not have the headcount to run a full in-house modelling team, so the first decision is often not which platform but who operates it. There are four common patterns.
+
+In the fully in-house model, the insurer licenses the platform, employs modellers and owns the model library. This gives the most control and the most key-person risk, and it requires a standing validation process.
+
+In the outsourced model, a third party operates the platform and delivers results to the insurer. This can be cost effective, but MAS Guidelines on Outsourcing and the notices on technology risk management and business continuity management apply, and the insurer remains fully responsible for the accuracy and governance of the results. Exit and substitution plans should be written before signing.
+
+In the group-provided model, a parent or regional office runs the engine. This is common for branches and subsidiaries, but local MAS reporting requirements, such as RBC2 calculations on the Singapore basis, must still be demonstrably produced and understood locally.
+
+In the hybrid model, the insurer keeps assumption setting, review and sign-off in-house while outsourcing model building, run production or maintenance. For many mid-sized insurers this is the most realistic balance, provided that roles are documented and the appointed actuary has access to everything needed to form an opinion.
+
+## Migrating platforms: the risks and the controls
+
+Platform migration is often triggered by licence cost, vendor support changes, a group standardisation decision or the retirement of a legacy system. The risks are well known: model translation errors, differences in numerical methods, loss of undocumented knowledge, and parallel-run fatigue.
+
+A sound migration plan includes the following controls:
+
+- A scoped inventory of every model, product, rider, reinsurance arrangement and assumption table, with materiality ranking.
+- A parallel run of at least one full valuation cycle, and ideally one quarter-end and one year-end, with agreed tolerances for differences in liabilities, risk adjustment and contractual service margin.
+- A reconciliation framework that explains every difference above tolerance by cause: data, assumption, methodology or implementation.
+- Independent validation by someone who did not build the new model, aligned with the insurer's model governance policy.
+- Board and risk committee visibility, including a documented go or no-go decision at the end of the parallel run.
+
+Timing matters. Avoid cutting over in the weeks before a year-end close or an RBC2 filing deadline, and build in time for the external auditor to review the new process.
+
+## Linking platform choice to RBC2 and the ORSA
+
+Under RBC2, capital requirements are sensitive to assumptions and to the structure of the projection, so an actuarial modelling platform becomes part of the capital framework itself. Weaknesses in the platform flow directly into the solvency position. The ORSA should therefore consider model risk explicitly: what happens if a model error of a given size is discovered, how quickly can the insurer re-run results, and what is the capital or earnings impact of a delayed filing.
+
+The same logic applies to RBC2 actuarial modelling for stress and scenario testing. If a single full run takes days, the insurer cannot perform the number of scenarios that a credible forward-looking ORSA needs. Run time is therefore a risk management constraint as well as an operational one. Teams that need more flexibility often add a proxy modelling layer, but proxy models bring their own validation burden and should be treated as models in their own right.
+
+For IFRS 17 modelling software, insurers should also test how the platform handles changes in estimates, reinsurance held, and onerous contract testing at the level of granularity the auditor expects. A tool that works well for the opening balance sheet may struggle with the monthly or quarterly close.
+
+## A decision checklist for Singapore insurers
+
+Before committing to a platform, an operating model or a migration, the board or its delegated committee should be able to answer yes to the following:
+
+- The platform has been tested on our actual products and at least one representative reinsurance arrangement, not only on vendor demonstration data.
+- We have costed licences, infrastructure, modellers, validation and parallel running over at least five years.
+- Responsibilities among the appointed actuary, the finance function, risk and any outsourced provider are documented.
+- The data lineage from policy administration to final reports is documented and has been reviewed by someone independent of the build.
+- Our ORSA and risk register reflect model and platform risk, and the board has seen the migration or selection risks.
+- An exit plan exists if the vendor or outsourcing partner can no longer serve us.
+
+If several of these cannot be answered with confidence, the selection process is not yet ready for a decision.
+
+## Next steps
+
+Choosing between RAFM and Prophet, or between running a model in-house and outsourcing it, is ultimately a governance and capital decision as much as a technical one. Alpha Consultant supports insurers with independent model reviews, platform selection assessments, migration validation and actuarial peer review. To discuss your modelling platform options, contact our [actuarial consulting](/expertise/actuarial-consulting) team, or read more about how modelling connects to capital in our [risk-based capital](/expertise/risk-based-capital) work.

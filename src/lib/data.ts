@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "rafm-vs-prophet-actuarial-modelling-platform-rbc2-ifrs17-singapore",
+    title: "RAFM vs Prophet: Choosing an Actuarial Modelling Platform for Singapore RBC2 and IFRS 17",
+    category: "Actuarial",
+    excerpt: "A practical decision framework for small and mid-sized Singapore insurers choosing, outsourcing or migrating an actuarial modelling platform. It compares RAFM and Prophet on the criteria that matter for RBC2 and IFRS 17, and sets out the controls needed for a safe migration.",
+    date: "2026-12-03",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["actuarial modelling platform Singapore insurers", "RAFM vs Prophet", "RBC2 actuarial modelling", "IFRS 17 modelling software insurers"],
+  },
+  {
     slug: "orsa-non-financial-risk-operational-climate-singapore-insurers",
     title: "Non-Financial Risks in ORSA: What MAS Expects Singapore Insurers to Cover",
     category: "Risk",
