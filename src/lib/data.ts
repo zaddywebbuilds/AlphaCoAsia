@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "iais-2026-orsa-thematic-note-risk-based-solvency-asia-lessons",
+    title: "IAIS 2026 Thematic Note on ORSA-Based Solvency Regimes: Lessons for Asian Insurers",
+    category: "APAC Markets",
+    excerpt: "The IAIS thematic note on building a risk-based solvency regime with the ORSA as a starting point has practical consequences for insurers operating across Singapore, Hong Kong and emerging ASEAN markets. This article explains the sequencing logic and what regional groups should change in their group ORSA.",
+    date: "2026-12-04",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["IAIS ORSA thematic note risk-based solvency", "ORSA risk-based solvency regime Asia", "IAIS ORSA 2026", "ORSA APAC regulators comparison"],
+  },
+  {
     slug: "rafm-vs-prophet-actuarial-modelling-platform-rbc2-ifrs17-singapore",
     title: "RAFM vs Prophet: Choosing an Actuarial Modelling Platform for Singapore RBC2 and IFRS 17",
     category: "Actuarial",
