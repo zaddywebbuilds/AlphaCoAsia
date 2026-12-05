@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "single-family-office-insurance-policies-designated-investments-mas-review",
+    title: "Single Family Office Insurance Policies as Designated Investments in Singapore: What MAS's Review Means for Insurers and Advisers",
+    category: "APAC Markets",
+    excerpt: "Reports that MAS may add insurance policies to the designated investments list for single family offices could open a new distribution segment. This article explains how the 13O and 13U schemes work, and the AML/CFT, conduct and capital implications for insurers, brokers and financial advisers.",
+    date: "2026-12-05",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["single family office insurance policies designated investments Singapore", "MAS 13O 13U family office insurance", "family office insurance Singapore", "designated investments list MAS"],
+  },
+  {
     slug: "iais-2026-orsa-thematic-note-risk-based-solvency-asia-lessons",
     title: "IAIS 2026 Thematic Note on ORSA-Based Solvency Regimes: Lessons for Asian Insurers",
     category: "APAC Markets",
