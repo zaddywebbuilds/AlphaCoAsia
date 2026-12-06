@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "mas-compliance-toolkit-marine-mutual-lloyds-asia-scheme-2026",
+    title: "MAS Compliance Toolkits for Marine Mutual Insurers and Lloyd's Asia Scheme (June 2026)",
+    category: "Regulatory",
+    excerpt: "MAS revised its compliance toolkits for marine mutual insurers and Lloyd's Asia Scheme participants on 22 June 2026. This article explains what each toolkit covers, how they differ from the direct insurer toolkit, and how to turn them into a working obligations register.",
+    date: "2026-12-06",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["Lloyd's Asia Scheme compliance toolkit", "marine mutual insurer Singapore MAS", "MAS compliance toolkit captive insurers 2026", "Lloyd's Asia Scheme Singapore requirements"],
+  },
+  {
     slug: "single-family-office-insurance-policies-designated-investments-mas-review",
     title: "Single Family Office Insurance Policies as Designated Investments in Singapore: What MAS's Review Means for Insurers and Advisers",
     category: "APAC Markets",
