@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "mas-product-highlights-sheet-investment-linked-policies-june-2027-insurers",
+    title: "MAS Product Highlights Sheet for Investment-Linked Policies from 1 June 2027: Insurer Readiness Guide",
+    category: "Regulatory",
+    excerpt: "MAS announced on 30 November 2026 that the product highlights sheet requirement for investment-linked policies starts on 1 June 2027. This guide covers scope, data lineage, governance, distributor readiness and a dated plan for life insurers.",
+    date: "2026-12-07",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["product highlights sheet investment-linked policies Singapore", "MAS ILP product highlights sheet 2027", "investment-linked policy disclosure requirements Singapore", "MAS insurance product disclosure 2026"],
+  },
+  {
     slug: "mas-compliance-toolkit-marine-mutual-lloyds-asia-scheme-2026",
     title: "MAS Compliance Toolkits for Marine Mutual Insurers and Lloyd's Asia Scheme (June 2026)",
     category: "Regulatory",
