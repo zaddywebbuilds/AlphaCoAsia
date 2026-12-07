@@ -1,0 +1,77 @@
+{
+  "week": "2026-W50",
+  "planned_on": "2026-12-07",
+  "search_summary": "Searches show live demand around MAS's 30 Nov 2026 move-forward of the ILP Product Highlights Sheet to 1 June 2027, the 2 Nov 2026 infrastructure/securitisation capital consultation, and the PCC/ILS framework, while ORSA, licensing-timeline and RBC2 queries are dominated by MAS primary pages and law-firm summaries with little practical how-to content. Specialist-consultancy results are thin on year-end actuarial valuation, regulatory calendars and broker toolkit guidance, which are gaps for dedicated pages.",
+  "articles": [
+    {
+      "date": "2026-12-07",
+      "title": "MAS Product Highlights Sheet for Investment-Linked Policies from 1 June 2027: Insurer Readiness Guide",
+      "slug": "mas-product-highlights-sheet-investment-linked-policies-june-2027-insurers",
+      "primary_keyword": "product highlights sheet investment-linked policies Singapore",
+      "secondary_keywords": ["MAS ILP product highlights sheet 2027", "investment-linked policy disclosure requirements Singapore", "MAS insurance product disclosure 2026"],
+      "category": "Regulatory",
+      "angle": "A practical readiness plan for life insurers now that MAS has brought the ILP PHS start date forward to 1 June 2027.",
+      "search_evidence": "Search 1 news result: MAS release dated 30 Nov 2026 bringing the ILP Product Highlights Sheet requirement forward to 1 June 2027; no dedicated advisory content found."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "How to Write an ORSA Report for MAS: Structure, Board Sign-Off and Common Gaps",
+      "slug": "orsa-report-structure-board-sign-off-singapore-insurers",
+      "primary_keyword": "ORSA report Singapore insurer",
+      "secondary_keywords": ["ORSA requirements Singapore", "MAS Notice 126 ORSA report", "ORSA board approval Singapore"],
+      "category": "Risk",
+      "angle": "A section-by-section template for the ORSA report that addresses MAS supervisory findings on refining ORSA reports.",
+      "search_evidence": "Search 3: results are MAS Notice 126/guidance PDFs and press saying insurers should 'refine' ORSA reports; no practical report-writing guide in results."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Year-End 2026 Actuarial Valuation Checklist for Singapore Insurers: RBC2, IFRS 17 and Appointed Actuary Sign-Off",
+      "slug": "year-end-2026-actuarial-valuation-checklist-singapore-insurers",
+      "primary_keyword": "actuarial valuation Singapore insurer year-end",
+      "secondary_keywords": ["RBC2 IFRS 17 reconciliation Singapore", "actuarial consulting Singapore insurance", "certifying actuary Singapore"],
+      "category": "Actuarial",
+      "angle": "A timely 31 December close checklist covering assumptions, data, model governance and sign-offs across RBC2 and IFRS 17.",
+      "search_evidence": "Search 7: results are dominated by job postings and consultant bios (RBC2/IFRS 17/Prophet skills), showing demand but no practical year-end content."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "MAS Insurer Licence Application Timeline: What Slows Approval Beyond the 3-Month Target",
+      "slug": "mas-insurer-licence-application-timeline-what-delays-approval",
+      "primary_keyword": "MAS insurance licence application timeline",
+      "secondary_keywords": ["how long MAS insurer licence takes", "direct insurer licence Singapore requirements", "insurance regulatory consultant Singapore"],
+      "category": "Regulatory",
+      "angle": "Stage-by-stage view of pre-application engagement, fit-and-proper, capital and business plan issues that commonly extend MAS review.",
+      "search_evidence": "Search 4: MAS pages state processing of up to 3 months (reinsurer) and 4 months (broker) after a complete application; no content explaining realistic delays."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Singapore as Asia's Reinsurance Hub: What the 2026 Policy Signals Mean for Foreign Reinsurers",
+      "slug": "singapore-asia-reinsurance-hub-2026-policy-signals-foreign-reinsurers",
+      "primary_keyword": "Singapore reinsurance hub Asia",
+      "secondary_keywords": ["Singapore International Reinsurance Conference 2026", "set up reinsurer Singapore", "MAS infrastructure insurer investment reform"],
+      "category": "APAC Markets",
+      "angle": "Connects ministerial comments, ILS/PCC reforms and infrastructure capital proposals into an entry-strategy view for foreign reinsurers.",
+      "search_evidence": "Search 1: Minister's SIRC speech on insurers supporting Asia's transformation, MAS PCC consultation and infrastructure investment proposals appear across news results."
+    },
+    {
+      "date": "2026-12-12",
+      "title": "MAS Compliance Toolkit for Insurance Brokers: A Practical Checklist for Approval and Ongoing Reporting",
+      "slug": "mas-compliance-toolkit-insurance-brokers-checklist-approval-reporting",
+      "primary_keyword": "MAS compliance toolkit insurance brokers",
+      "secondary_keywords": ["insurance broker licence Singapore compliance", "Singapore insurance compliance 2026", "insurance broker MAS reporting requirements"],
+      "category": "Regulatory",
+      "angle": "Turns the MAS broker toolkit into an operating checklist for brokers and prospective applicants, including approval triggers and timelines.",
+      "search_evidence": "Search 8: MAS compliance toolkit for insurance brokers surfaces in results with June 2026 revisions; existing site toolkit articles cover insurers, captives and marine mutuals but not brokers."
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Singapore Insurer Regulatory Calendar 2027: Filing Deadlines, Notices and Compliance Dates to Plan Now",
+      "slug": "singapore-insurer-regulatory-calendar-2027-filing-deadlines-compliance-dates",
+      "primary_keyword": "Singapore insurance compliance 2026 calendar",
+      "secondary_keywords": ["MAS insurer regulatory filing deadlines", "insurance compliance requirements Singapore 2027", "MAS FSG-03 PHS 2027 dates"],
+      "category": "Risk",
+      "angle": "One consolidated planning calendar of 2027 compliance dates (ILP PHS, AT1/Tier 2 restrictions, AML/CFT, ORSA, RBC2 changes) for compliance and risk heads.",
+      "search_evidence": "Search 8: compliance results are fragmented across proliferation financing, advertising guidelines, toolkits and round-ups; no consolidated forward calendar found."
+    }
+  ]
+}
