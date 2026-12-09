@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "year-end-2026-actuarial-valuation-checklist-singapore-insurers",
+    title: "Year-End 2026 Actuarial Valuation Checklist for Singapore Insurers: RBC2, IFRS 17 and Appointed Actuary Sign-Off",
+    category: "Actuarial",
+    excerpt: "A practical 31 December 2026 close checklist for Singapore insurers covering data freeze, assumption governance, RBC2 and IFRS 17 reconciliation, model validation and appointed actuary sign-off. Built for chief actuaries, finance heads and CROs planning the year-end timeline.",
+    date: "2026-12-09",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["actuarial valuation Singapore insurer year-end", "RBC2 IFRS 17 reconciliation Singapore", "actuarial consulting Singapore insurance", "certifying actuary Singapore"],
+  },
+  {
     slug: "mas-product-highlights-sheet-investment-linked-policies-june-2027-insurers",
     title: "MAS Product Highlights Sheet for Investment-Linked Policies from 1 June 2027: Insurer Readiness Guide",
     category: "Regulatory",
