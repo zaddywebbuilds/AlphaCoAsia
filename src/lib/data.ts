@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "mas-insurer-licence-application-timeline-what-delays-approval",
+    title: "MAS Insurer Licence Application Timeline: What Slows Approval Beyond the 3-Month Target",
+    category: "Regulatory",
+    excerpt: "MAS publishes indicative processing times for licence applications, but real elapsed time is longer. This article walks through the stages where reviews stall, from fit and proper assessment and capital planning to business plan and AML/CFT gaps, and how to build a realistic schedule.",
+    date: "2026-12-10",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["MAS insurance licence application timeline", "how long MAS insurer licence takes", "direct insurer licence Singapore requirements", "insurance regulatory consultant Singapore"],
+  },
+  {
     slug: "year-end-2026-actuarial-valuation-checklist-singapore-insurers",
     title: "Year-End 2026 Actuarial Valuation Checklist for Singapore Insurers: RBC2, IFRS 17 and Appointed Actuary Sign-Off",
     category: "Actuarial",
