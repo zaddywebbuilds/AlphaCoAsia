@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "singapore-asia-reinsurance-hub-2026-policy-signals-foreign-reinsurers",
+    title: "Singapore as Asia's Reinsurance Hub: What the 2026 Policy Signals Mean for Foreign Reinsurers",
+    category: "APAC Markets",
+    excerpt: "Ministerial comments, the proposed protected cell company framework, the ILS Grant Scheme and MAS infrastructure capital proposals all point to a larger reinsurance role for Singapore. This article separates what is in force from what is proposed and maps each signal to an entry route for foreign reinsurers.",
+    date: "2026-12-11",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["Singapore reinsurance hub Asia", "Singapore International Reinsurance Conference 2026", "set up reinsurer Singapore", "MAS infrastructure insurer investment reform"],
+  },
+  {
     slug: "mas-insurer-licence-application-timeline-what-delays-approval",
     title: "MAS Insurer Licence Application Timeline: What Slows Approval Beyond the 3-Month Target",
     category: "Regulatory",
