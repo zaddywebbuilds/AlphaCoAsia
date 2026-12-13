@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "singapore-insurer-regulatory-calendar-2027-filing-deadlines-compliance-dates",
+    title: "Singapore Insurer Regulatory Calendar 2027: Filing Deadlines, Notices and Compliance Dates to Plan Now",
+    category: "Risk",
+    excerpt: "A consolidated planning framework for 2027 compliance, anchored on the 1 June 2027 ILP Product Highlights Sheet date and the recurring ORSA, RBC2, regulatory return and AML/CFT cycles. It shows how to set internal deadlines and which dates to verify against current MAS texts.",
+    date: "2026-12-13",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["Singapore insurance compliance 2026 calendar", "MAS insurer regulatory filing deadlines", "insurance compliance requirements Singapore 2027", "MAS FSG-03 PHS 2027 dates"],
+  },
+  {
     slug: "singapore-asia-reinsurance-hub-2026-policy-signals-foreign-reinsurers",
     title: "Singapore as Asia's Reinsurance Hub: What the 2026 Policy Signals Mean for Foreign Reinsurers",
     category: "APAC Markets",
