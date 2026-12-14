@@ -1,0 +1,77 @@
+{
+  "week": "2026-W51",
+  "planned_on": "2026-12-14",
+  "search_summary": "Demand is concentrated on the MAS 2 Nov 2026 RBC2 consultation on infrastructure/securitisation capital (closing 18 Dec), the S$30m Infrastructure Capability Development Grant, the 2026 proliferation financing amendments, AI governance ahead of Oct 2027, and the updated broker compliance toolkit (v3.7, June 2026). Competitor results for 'insurance regulatory consultant Singapore' are dominated by law firms and Big-4 pages, with thin dedicated content on Appointed Actuary duties, fit-and-proper for insurer directors, tax incentives for reinsurers/captives, and regional market entry; these are gaps AlphaCoAsia can own.",
+  "articles": [
+    {
+      "date": "2026-12-14",
+      "title": "MAS Infrastructure Capability Development Grant: S$30 Million Support for Singapore Insurers Explained",
+      "slug": "mas-infrastructure-capability-development-grant-insurers-eligibility",
+      "primary_keyword": "MAS Infrastructure Capability Development Grant insurers",
+      "secondary_keywords": ["S$30 million infrastructure grant insurers", "insurer infrastructure investment capability Singapore", "MAS grant eligibility insurers"],
+      "category": "Regulatory",
+      "angle": "Practical guide to who qualifies for the new grant, what costs it may cover, and how to pair it with the RBC2 infrastructure capital proposals.",
+      "search_evidence": "Extended search 'MAS insurance Singapore 2026' surfaced the S$30m grant alongside the Nov 2026 capital consultation; no dedicated explainer from advisory competitors."
+    },
+    {
+      "date": "2026-12-15",
+      "title": "MAS Compliance Toolkit for Insurance Brokers Version 3.7: Filings and Notifications Checklist",
+      "slug": "mas-compliance-toolkit-insurance-brokers-version-3-7-filings-checklist",
+      "primary_keyword": "MAS compliance toolkit insurance brokers",
+      "secondary_keywords": ["insurance broker regulatory filings Singapore", "Insurance Act broker notifications", "broker compliance checklist 2026"],
+      "category": "Regulatory",
+      "angle": "Turn the June 2026 toolkit update into an actionable annual filing and event-notification calendar for Singapore brokers.",
+      "search_evidence": "Search 'Singapore insurance compliance 2026' returned MAS toolkit v3.7 (5 June 2026); 'MAS licence application insurance' showed strong broker licensing interest."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Appointed Actuary in Singapore: Role, Responsibilities and Appointment Requirements for Insurers",
+      "slug": "appointed-actuary-singapore-insurer-role-responsibilities-mas-requirements",
+      "primary_keyword": "appointed actuary Singapore",
+      "secondary_keywords": ["appointed actuary MAS requirements", "appointed actuary outsourcing", "actuarial function insurer Singapore"],
+      "category": "Actuarial",
+      "angle": "Explain what MAS expects of the Appointed Actuary, independence and reporting lines, and when outsourced or group appointments are appropriate.",
+      "search_evidence": "Search 'actuarial consulting Singapore insurance' showed Appointed Actuary support as a recurring service but only job ads and bios, no explanatory content."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "MAS Project MindForge AI Risk Management Toolkit: What Insurers Should Adopt",
+      "slug": "mas-project-mindforge-ai-risk-management-toolkit-insurers",
+      "primary_keyword": "MAS AI risk management toolkit insurers",
+      "secondary_keywords": ["Project MindForge insurers", "AI model risk Singapore insurance", "AI governance framework 2027 insurers"],
+      "category": "Risk",
+      "angle": "Map the March 2026 toolkit to insurer model risk, ORSA and ERM processes ahead of the October 2027 AI governance compliance date.",
+      "search_evidence": "Search 'Singapore insurance compliance 2026' returned MindForge phase two toolkit and the 2027 AI governance deadline; existing site content covers readiness but not the toolkit itself."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Entering the Vietnam Insurance Market from Singapore: Licensing, Ownership and Capital Considerations",
+      "slug": "vietnam-insurance-market-entry-singapore-insurers-licensing-ownership",
+      "primary_keyword": "Vietnam insurance market entry",
+      "secondary_keywords": ["foreign insurer Vietnam licence", "ASEAN insurance market entry", "Vietnam insurance regulation foreign ownership"],
+      "category": "APAC Markets",
+      "angle": "Compare Vietnam's entry routes with Singapore's regime for Singapore-based groups looking at ASEAN expansion.",
+      "search_evidence": "Law-firm results for 'insurance regulatory consultant Singapore' focus on Singapore only; the site covers Indonesia and Malaysia due diligence but has no Vietnam or wider ASEAN entry page."
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Fit and Proper Requirements for Insurer Directors and Key Appointment Holders in Singapore",
+      "slug": "fit-and-proper-insurer-directors-key-appointment-holders-singapore-mas",
+      "primary_keyword": "MAS fit and proper insurer directors",
+      "secondary_keywords": ["key appointment holder insurer Singapore", "MAS approval director insurer", "licence application fit and proper assessment"],
+      "category": "Regulatory",
+      "angle": "Show applicants and existing licensees how MAS assesses honesty, competence and financial soundness, and how to prepare board and KAH submissions.",
+      "search_evidence": "Search 'MAS licence application insurance' showed completeness of application and admission criteria as the main concern; no practitioner page on fit and proper for insurance appointments."
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Singapore Tax Incentives for Reinsurers and Captives: Insurance Business Development Concession Explained",
+      "slug": "singapore-tax-incentives-reinsurers-captives-insurance-business-development",
+      "primary_keyword": "Singapore tax incentive reinsurers captives",
+      "secondary_keywords": ["insurance business development concession", "Singapore reinsurance hub tax", "captive insurer Singapore tax benefits"],
+      "category": "APAC Markets",
+      "angle": "Position Singapore against other Asian domiciles on tax and incentives, tied to the 2026 reinsurance hub, PCC and ILS developments.",
+      "search_evidence": "Extended search 'MAS insurance Singapore 2026' highlighted the PCC consultation and ILS push; existing captive pieces compare domiciles but do not address tax incentives."
+    }
+  ]
+}
