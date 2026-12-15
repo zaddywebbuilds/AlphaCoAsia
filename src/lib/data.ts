@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "mas-compliance-toolkit-insurance-brokers-version-3-7-filings-checklist",
+    title: "MAS Compliance Toolkit for Insurance Brokers Version 3.7: Filings and Notifications Checklist",
+    category: "Regulatory",
+    excerpt: "Turns the June 2026 MAS toolkit for insurance brokers into two working schedules: an annual filing calendar and an event-notification register with named owners. It also covers fit and proper files, AML/CFT items and the evidence brokers should retain.",
+    date: "2026-12-15",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["MAS compliance toolkit insurance brokers", "insurance broker regulatory filings Singapore", "Insurance Act broker notifications", "broker compliance checklist 2026"],
+  },
+  {
     slug: "singapore-insurer-regulatory-calendar-2027-filing-deadlines-compliance-dates",
     title: "Singapore Insurer Regulatory Calendar 2027: Filing Deadlines, Notices and Compliance Dates to Plan Now",
     category: "Risk",
