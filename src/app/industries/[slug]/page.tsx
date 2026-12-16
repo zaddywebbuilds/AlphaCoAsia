@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: ind.title,
     description: ind.description,
     keywords: ind.challenges,
-    alternates: { canonical: `/industries/${slug}` },
+    alternates: { canonical: `/industries/${slug}/` },
     openGraph: {
       title: `${ind.title} | Alpha Consultant`,
       description: ind.description,

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { LeadershipSection } from "@/components/sections/LeadershipSection";
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "About Us",
   description:
     "Alpha Consultant is a boutique insurance, actuarial, risk and regulatory advisory firm based in Singapore, led by senior practitioners with 20+ years of APAC experience.",
-  alternates: { canonical: "/about" },
+  alternates: { canonical: "/about/" },
 };
 
 export default function AboutPage() {

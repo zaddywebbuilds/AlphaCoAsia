@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   description:
     "Alpha Consultant privacy notice — how we collect, use and protect personal data in accordance with Singapore's Personal Data Protection Act (PDPA).",
   robots: { index: true, follow: true },
+  alternates: { canonical: "/privacy/" },
 };
 
 const LAST_UPDATED = "October 2024";

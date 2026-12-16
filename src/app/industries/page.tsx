@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Navbar } from "@/components/layout/Navbar";
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: "Industries We Serve",
   description:
     "Alpha Consultant advises insurers, insurance brokers, financial advisers, fintechs, banks, asset managers and professional services firms across Asia Pacific.",
-  alternates: { canonical: "/industries" },
+  alternates: { canonical: "/industries/" },
 };
 
 export default function IndustriesPage() {

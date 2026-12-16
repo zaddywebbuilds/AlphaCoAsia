@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle } from "lucide-react";
 import { Navbar } from "@/components/layout/Navbar";
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "ERM framework Singapore",
     "insurance advisory Singapore",
   ],
-  alternates: { canonical: "/singapore" },
+  alternates: { canonical: "/singapore/" },
   openGraph: {
     title: "Insurance & Risk Advisory Singapore | Alpha Consultant",
     description:

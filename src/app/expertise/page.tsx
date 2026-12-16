@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Navbar } from "@/components/layout/Navbar";
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "Insurance, Risk & Actuarial Advisory Expertise",
   description:
     "Alpha Consultant's specialist expertise spans enterprise risk management, actuarial consulting, ORSA, RBC2, regulatory licensing, AML/CFT, insurtech and Asia market entry.",
-  alternates: { canonical: "/expertise" },
+  alternates: { canonical: "/expertise/" },
 };
 
 export default function ExpertisePage() {

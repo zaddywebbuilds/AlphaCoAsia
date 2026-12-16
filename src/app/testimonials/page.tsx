@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Client Testimonials",
   description:
     "What clients and industry peers say about working with Alpha Consultant across insurance, risk management, actuarial and regulatory advisory engagements in Asia Pacific.",
+  alternates: { canonical: "/testimonials/" },
 };
 
 const SERVICE_LABEL: Record<string, string> = {

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: "Our Team",
   description:
     "The Alpha Consultant leadership team — chartered actuaries, C-suite executives and corporate finance specialists with deep experience across Asia Pacific insurance, risk, regulatory and capital markets.",
-  alternates: { canonical: "/team" },
+  alternates: { canonical: "/team/" },
   openGraph: {
     title: "Our Team | Alpha Consultant",
     description:

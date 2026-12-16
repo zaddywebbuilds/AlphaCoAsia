@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
   description:
     "Perspectives on insurance regulation, enterprise risk management, actuarial matters, insurtech and emerging financial services trends across Asia Pacific.",
-  alternates: { canonical: "/insights" },
+  alternates: { canonical: "/insights/" },
   openGraph: {
     title: "Insurance, Risk & Regulatory Insights | Alpha Consultant",
     description:
