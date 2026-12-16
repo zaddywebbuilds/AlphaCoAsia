@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "appointed-actuary-singapore-insurer-role-responsibilities-mas-requirements",
+    title: "Appointed Actuary in Singapore: Role, Responsibilities and Appointment Requirements for Insurers",
+    category: "Actuarial",
+    excerpt: "Explains the statutory duties of the appointed actuary in Singapore, what MAS expects on appointment and independence, and how to structure reporting lines. It also tests when external or group appointments are defensible and what evidence to keep for supervisory review.",
+    date: "2026-12-16",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["appointed actuary Singapore", "appointed actuary MAS requirements", "appointed actuary outsourcing", "actuarial function insurer Singapore"],
+  },
+  {
     slug: "mas-compliance-toolkit-insurance-brokers-version-3-7-filings-checklist",
     title: "MAS Compliance Toolkit for Insurance Brokers Version 3.7: Filings and Notifications Checklist",
     category: "Regulatory",
