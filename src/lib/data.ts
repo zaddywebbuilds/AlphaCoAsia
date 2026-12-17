@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "mas-project-mindforge-ai-risk-management-toolkit-insurers",
+    title: "MAS Project MindForge AI Risk Management Toolkit: What Insurers Should Adopt",
+    category: "Risk",
+    excerpt: "Maps the MAS Project MindForge AI risk management toolkit to insurer model risk, ORSA and ERM processes. Sets out an AI inventory, materiality rating, governance and third-party controls, with a practical timeline to the October 2027 compliance date.",
+    date: "2026-12-17",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["MAS AI risk management toolkit insurers", "Project MindForge insurers", "AI model risk Singapore insurance", "AI governance framework 2027 insurers"],
+  },
+  {
     slug: "appointed-actuary-singapore-insurer-role-responsibilities-mas-requirements",
     title: "Appointed Actuary in Singapore: Role, Responsibilities and Appointment Requirements for Insurers",
     category: "Actuarial",
