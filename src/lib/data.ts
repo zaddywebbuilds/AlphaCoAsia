@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "vietnam-insurance-market-entry-singapore-insurers-licensing-ownership",
+    title: "Entering the Vietnam Insurance Market from Singapore: Licensing, Ownership and Capital Considerations",
+    category: "APAC Markets",
+    excerpt: "A planning framework for Singapore groups assessing Vietnam insurance market entry. Covers the Law on Insurance Business 2022, entry routes and foreign ownership, licensing, capital and group governance impacts.",
+    date: "2026-12-18",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["Vietnam insurance market entry", "foreign insurer Vietnam licence", "ASEAN insurance market entry", "Vietnam insurance regulation foreign ownership"],
+  },
+  {
     slug: "mas-project-mindforge-ai-risk-management-toolkit-insurers",
     title: "MAS Project MindForge AI Risk Management Toolkit: What Insurers Should Adopt",
     category: "Risk",
