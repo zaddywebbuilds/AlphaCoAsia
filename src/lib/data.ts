@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "fit-and-proper-insurer-directors-key-appointment-holders-singapore-mas",
+    title: "Fit and Proper Requirements for Insurer Directors and Key Appointment Holders in Singapore",
+    category: "Regulatory",
+    excerpt: "How MAS assesses directors and key appointment holders of Singapore insurers under FSG-G01 and the Insurance Act. Covers the internal assessment, board composition, common causes of delay and how to prepare a complete submission.",
+    date: "2026-12-19",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["MAS fit and proper insurer directors", "key appointment holder insurer Singapore", "MAS approval director insurer", "licence application fit and proper assessment"],
+  },
+  {
     slug: "vietnam-insurance-market-entry-singapore-insurers-licensing-ownership",
     title: "Entering the Vietnam Insurance Market from Singapore: Licensing, Ownership and Capital Considerations",
     category: "APAC Markets",
