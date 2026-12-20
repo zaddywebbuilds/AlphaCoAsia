@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "singapore-tax-incentives-reinsurers-captives-insurance-business-development",
+    title: "Singapore Tax Incentives for Reinsurers and Captives: Insurance Business Development Concession Explained",
+    category: "APAC Markets",
+    excerpt: "How the Insurance Business Development concession works for reinsurers and captives in Singapore, who it is aimed at, and how it interacts with substance, transfer pricing and global minimum tax. Includes a practical sequence for preparing a licence and incentive application.",
+    date: "2026-12-20",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["Singapore tax incentive reinsurers captives", "insurance business development concession", "Singapore reinsurance hub tax", "captive insurer Singapore tax benefits"],
+  },
+  {
     slug: "fit-and-proper-insurer-directors-key-appointment-holders-singapore-mas",
     title: "Fit and Proper Requirements for Insurer Directors and Key Appointment Holders in Singapore",
     category: "Regulatory",
