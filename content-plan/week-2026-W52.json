@@ -1,0 +1,77 @@
+{
+  "week": "2026-W52",
+  "planned_on": "2026-12-21",
+  "search_summary": "Demand is concentrated on very recent MAS developments: the simplified advisory framework for basic insurance (effective 14 Dec 2026), the AI governance rules phasing in from Oct 2027, the P016-2026 corporate governance consultation, and ongoing ORSA/RBC2 questions. Competitor results for 'insurance regulatory consultant Singapore' are dominated by law firms and large advisory brands, leaving thin dedicated content on how to choose between consultant types, ORSA report content, and practical regulatory change management. Actuarial consulting results are mostly job listings, so practical buyer-oriented actuarial content is a gap.",
+  "articles": [
+    {
+      "date": "2026-12-21",
+      "title": "MAS Simplified Advisory Framework for Basic Insurance: What Insurers and Financial Advisers Must Change",
+      "slug": "mas-simplified-advisory-framework-basic-insurance-insurers-financial-advisers",
+      "primary_keyword": "MAS simplified advisory framework basic insurance",
+      "secondary_keywords": ["basic insurance advice Singapore 2026", "MAS four questions insurance advice", "financial adviser compliance MAS 2026"],
+      "category": "Regulatory",
+      "angle": "Operational compliance walkthrough of the framework effective 14 December 2026: reduced information collection, benchmarks, exclusions and what to update in processes and records.",
+      "search_evidence": "Top news result for 'MAS insurance Singapore 2026'; multiple compliance blogs and consumer sites covering it, but no insurer-side implementation guide."
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Singapore AI Governance Rules for Insurers: Roadmap to the October 2027 Compliance Date",
+      "slug": "singapore-ai-governance-rules-insurers-2027-compliance-roadmap",
+      "primary_keyword": "Singapore AI governance insurers 2027",
+      "secondary_keywords": ["AI risk management insurers MAS", "AI governance framework insurance brokers Singapore", "insurer AI model risk"],
+      "category": "Risk",
+      "angle": "A phased gap-assessment and ERM integration plan for the October 2027 start and October 2028 full implementation, going beyond the MindForge toolkit.",
+      "search_evidence": "Insurance Business Asia article on AI governance rules before 2027 surfaced in 'Singapore insurance compliance 2026'."
+    },
+    {
+      "date": "2026-12-23",
+      "title": "ORSA Report Contents: What MAS Expects in an Insurer's ORSA Document and Board Sign-Off",
+      "slug": "orsa-report-contents-mas-expectations-board-sign-off-singapore-insurers",
+      "primary_keyword": "ORSA report Singapore insurer",
+      "secondary_keywords": ["ORSA requirements Singapore", "MAS ORSA guidance 2021", "ORSA board approval"],
+      "category": "Risk",
+      "angle": "Section-by-section structure of a defensible ORSA report, mapped to Notice 126 and MAS ORSA guidance, with common documentation gaps.",
+      "search_evidence": "Search for 'ORSA requirements Singapore insurer' returns only MAS PDFs and dated commentary; no practical report-structure guide."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "MAS Corporate Governance Consultation P016-2026: Implications for Insurer Boards",
+      "slug": "mas-corporate-governance-consultation-p016-2026-insurer-boards",
+      "primary_keyword": "MAS corporate governance consultation insurers",
+      "secondary_keywords": ["P016-2026 MAS", "insurer board governance Singapore", "MAS governance banks and insurers"],
+      "category": "Regulatory",
+      "angle": "Summarise the proposals (comments closed 9 Dec 2026) and what boards and company secretaries should prepare before final rules.",
+      "search_evidence": "Consultation P016-2026 listed in 'Singapore insurance compliance 2026' results; no dedicated insurer-focused analysis found."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "How to Choose an Actuarial Consultant in Singapore: Appointed Actuary, Certifying Actuary and Project Support Compared",
+      "slug": "how-to-choose-actuarial-consultant-singapore-insurer-rbc2-ifrs17",
+      "primary_keyword": "actuarial consulting Singapore insurance",
+      "secondary_keywords": ["certifying actuary Singapore", "actuarial consultant RBC2 IFRS 17", "actuarial services Singapore insurers"],
+      "category": "Actuarial",
+      "angle": "Buyer's guide to scoping actuarial engagements, independence considerations, modelling skills and what to ask before hiring.",
+      "search_evidence": "Results for 'actuarial consulting Singapore insurance' are dominated by job listings and partner profiles, leaving buyer-oriented guidance thin."
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Insurance Regulatory Consultant in Singapore: When to Use a Compliance Advisory Firm, a Big Four Practice or a Law Firm",
+      "slug": "insurance-regulatory-consultant-singapore-advisory-vs-big-four-vs-law-firm",
+      "primary_keyword": "insurance regulatory consultant Singapore",
+      "secondary_keywords": ["MAS compliance consultant", "insurance compliance advisory Singapore", "regulatory consulting cost insurers"],
+      "category": "Regulatory",
+      "angle": "Decision framework by task type (licensing, remediation, change management, disputes), extending the existing law-firm comparison with Big Four and boutique options.",
+      "search_evidence": "SERP for 'insurance regulatory consultant Singapore' shows mainly law firms and Protiviti; no neutral comparison page."
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Malaysia Insurance Market Entry for Singapore Insurers: Licensing, Foreign Ownership and Capital",
+      "slug": "malaysia-insurance-market-entry-singapore-insurers-licensing-foreign-ownership",
+      "primary_keyword": "Malaysia insurance market entry foreign ownership",
+      "secondary_keywords": ["Bank Negara insurance licence", "Singapore insurer expand Malaysia", "ASEAN insurance market entry"],
+      "category": "APAC Markets",
+      "angle": "Regional expansion guide contrasting Malaysian licensing and capital with Singapore's regime, complementing the Vietnam and Indonesia content.",
+      "search_evidence": "Skadden/Norton Rose APAC regulation results and market-entry demand in search; no existing Malaysia entry article on the site."
+    }
+  ]
+}
