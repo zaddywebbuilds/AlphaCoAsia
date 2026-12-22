@@ -700,6 +700,16 @@ export const APAC_MARKETS = [
 
 export const INSIGHTS_PLACEHOLDER = [
   {
+    slug: "singapore-ai-governance-rules-insurers-2027-compliance-roadmap",
+    title: "Singapore AI Governance Rules for Insurers: Roadmap to the October 2027 Compliance Date",
+    category: "Risk",
+    excerpt: "A phased gap assessment and ERM integration plan for Singapore insurers preparing for the October 2027 start and October 2028 full implementation of MAS AI governance expectations. Covers inventory, materiality rating, model risk, ORSA integration, third-party AI contracts and board evidence.",
+    date: "2026-12-22",
+    readTime: "8 min read",
+    author: "Alpha Consultant",
+    covers: ["Singapore AI governance insurers 2027", "AI risk management insurers MAS", "AI governance framework insurance brokers Singapore", "insurer AI model risk"],
+  },
+  {
     slug: "singapore-tax-incentives-reinsurers-captives-insurance-business-development",
     title: "Singapore Tax Incentives for Reinsurers and Captives: Insurance Business Development Concession Explained",
     category: "APAC Markets",
